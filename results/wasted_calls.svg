@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" font-family="sans-serif"><rect width="100%" height="100%" fill="white"/><text x="30" y="30" font-size="18" font-weight="bold">Wasted API calls by retry policy (10 seeds)</text>
+<text x="140" y="390" font-size="14" text-anchor="middle">capacity 15/step</text>
+<rect x="80" y="139.5" width="45" height="220.5" fill="#d64545"/><text x="102" y="129.5" font-size="12" text-anchor="middle">74%</text>
+<rect x="135" y="217.20000000000002" width="45" height="142.79999999999998" fill="#e0a030"/><text x="157" y="207.20000000000002" font-size="12" text-anchor="middle">48%</text>
+<rect x="190" y="248.4" width="45" height="111.6" fill="#2e9e6b"/><text x="212" y="238.4" font-size="12" text-anchor="middle">37%</text>
+<text x="350" y="390" font-size="14" text-anchor="middle">capacity 20/step</text>
+<rect x="290" y="197.39999999999998" width="45" height="162.60000000000002" fill="#d64545"/><text x="312" y="187.39999999999998" font-size="12" text-anchor="middle">54%</text>
+<rect x="345" y="274.2" width="45" height="85.8" fill="#e0a030"/><text x="367" y="264.2" font-size="12" text-anchor="middle">29%</text>
+<rect x="400" y="298.5" width="45" height="61.49999999999999" fill="#2e9e6b"/><text x="422" y="288.5" font-size="12" text-anchor="middle">20%</text>
+<text x="560" y="390" font-size="14" text-anchor="middle">capacity 25/step</text>
+<rect x="500" y="355.2" width="45" height="4.8" fill="#d64545"/><text x="522" y="345.2" font-size="12" text-anchor="middle">2%</text>
+<rect x="555" y="354.9" width="45" height="5.1000000000000005" fill="#e0a030"/><text x="577" y="344.9" font-size="12" text-anchor="middle">2%</text>
+<rect x="610" y="355.5" width="45" height="4.5" fill="#2e9e6b"/><text x="632" y="345.5" font-size="12" text-anchor="middle">2%</text>
+<rect x="80" y="45" width="14" height="14" fill="#d64545"/><text x="100" y="57" font-size="13">immediate</text>
+<rect x="240" y="45" width="14" height="14" fill="#e0a030"/><text x="260" y="57" font-size="13">fixed</text>
+<rect x="400" y="45" width="14" height="14" fill="#2e9e6b"/><text x="420" y="57" font-size="13">exponential</text>
+</svg>
